@@ -2,6 +2,13 @@
 👋 Hi, I'm Harsh <br>Master's student in Data Mining & Optimization Architecture at CY Tech, France 🇫🇷<br>I build things with data — dashboards, ML pipelines, and analytics projects that actually get used. Currently looking for a 6-month data science or data analytics internship in Paris.<br>🔭 What I work on:<br>End-to-end data science projects — from raw data collection and cleaning, to modelling, visualisation, and storytelling. I keep uploading new projects regularly, so check back often!<br> 📊 Fields I work in: Data Science • Machine Learning • Data Analytics • Computer Vision • NLP • Business Intelligence<br>🌍 Based in Cergy, France | Open to opportunities in European Union<br>📫 harshprajapati2783@gmail.com
 
 
+## 🌐 Portfolio:
+**[harshbaee.github.io](https://harshbaee.github.io/)**: my computer vision and machine learning projects with their real results: safety monitoring at L&T, NutriMind AI, my pix2pix vs CycleGAN thesis, driver monitoring, air pollution with Spark and a hotel data internship.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-harshbaee.github.io-C9502F?style=for-the-badge)](https://harshbaee.github.io/)
+
+<a href="https://harshbaee.github.io/"><img src="portfolio-preview.jpg" alt="My portfolio: a pose skeleton drawn the way a keypoint model outputs one, next to my name" width="720"></a>
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/callmeharshmaybe) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/harsh2783) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/jaanebeyy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Harshprajapati2783@gmail.com)
 
